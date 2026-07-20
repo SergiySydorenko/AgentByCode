@@ -1,0 +1,13 @@
+The James Webb Space Telescope has revolutionized our understanding of the early universe.
+Launched in December 2021, it uses infrared instruments to peer through cosmic dust and
+observe galaxies that formed shortly after the Big Bang. Unlike its predecessor, the
+Hubble Space Telescope, Webb orbits the Sun at a stable point known as L2, roughly 1.5
+million kilometers from Earth. This position allows its sunshield to keep the instruments
+extremely cold, which is essential for detecting faint infrared light from distant objects.
+
+Among its most notable discoveries are galaxies that appear far more massive and mature
+than expected for their age, challenging existing models of galaxy formation. Webb has
+also captured detailed images of exoplanet atmospheres, providing clues about their
+chemical composition and potential habitability. Scientists continue to analyze the flood
+of data, and many expect the telescope's observations to reshape astrophysics for decades
+to come.

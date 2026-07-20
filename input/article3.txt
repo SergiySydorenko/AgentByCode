@@ -1,0 +1,15 @@
+Large language models have transformed the way software is built, enabling applications
+that can understand and generate natural language with remarkable fluency. These models
+are trained on vast corpora of text and learn statistical patterns that allow them to
+perform tasks ranging from summarization to code generation without task-specific training.
+
+A growing area of interest is the concept of an "agent": a system that uses a language
+model not just to answer a single question, but to make a sequence of decisions, invoke
+tools, and observe results in a loop until a goal is achieved. This pattern separates the
+reasoning performed by the model from the actions performed by the surrounding program,
+which only executes what the model decides.
+
+Building such agents from scratch, without relying on heavyweight frameworks, helps
+developers understand the core mechanics: state management, tool interfaces, and the
+decision loop itself. This understanding is valuable even when frameworks are used later,
+since it clarifies what those frameworks are actually automating.
